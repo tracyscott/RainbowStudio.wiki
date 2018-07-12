@@ -1,1 +1,1 @@
-Welcome to the RainbowStudio wiki!
+Some initial documentation.
