@@ -4,7 +4,7 @@
 [Pattern Ideas](https://github.com/tracyscott/RainbowStudio/wiki/Pattern-Ideas)
 
 ## Animated Pixel Art Tools
-I use [aesprite](https://www.aseprite.org).  It can import sprite sheets and convert them to animated GIFs, which can be used by the AnimatedSpritePP pattern.  Supports onion skinning (shows faint previous and next frames for animation reference).
+I use [aesprite](https://www.aseprite.org).  It can import sprite sheets and convert them to animated GIFs, which can be used by the AnimatedSpritePP pattern.  Supports onion skinning (shows faint previous and next frames for animation reference). Windows, Mac, Linux
 
 [Pixksel](https://www.piskelapp.com/) Free browser based editor.
 
