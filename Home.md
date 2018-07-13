@@ -18,6 +18,8 @@ I use [aesprite](https://www.aseprite.org).  It can import sprite sheets and con
 
 [Pixel Joint](http://pixeljoint.com/) Top pixel art forum.
 
-[Sprites Database](http://spritedatabase.net/) Retro gaming sprites.
+[Sprites Database](http://spritedatabase.net/) Rips from gaming sprites.
+
+[Game Sprites Archive](http://www.gsarchives.net/index2.php) Rips from retro games.
 
 
