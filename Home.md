@@ -14,4 +14,10 @@ I use [aesprite](https://www.aseprite.org).  It can import sprite sheets and con
 
 [Pixel Art Maker](http://pixelartmaker.com/) Web. No animation.
 
+[2D Will Never Die](https://2dwillneverdie.com/tutorial/) Pixel Art tutorials etc.  Cool site.
+
+[Pixel Joint](http://pixeljoint.com/) Top pixel art forum.
+
+[Sprites Database](http://spritedatabase.net/) Retro gaming sprites.
+
 
