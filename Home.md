@@ -12,6 +12,6 @@ I use [aesprite](https://www.aseprite.org).  It can import sprite sheets and con
 
 [GraphicsGale](https://graphicsgale.com/us/) Windows.  Supports onion skinning.  Free.
 
-
+[Pixel Art Maker](http://pixelartmaker.com/) Web. No animation.
 
 
