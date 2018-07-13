@@ -6,7 +6,7 @@
 ## Animated Pixel Art Tools
 I use [aesprite](https://www.aseprite.org).  It can import sprite sheets and convert them to animated GIFs, which can be used by the AnimatedSpritePP pattern.  Supports onion skinning (shows faint previous and next frames for animation reference). Windows, Mac, Linux $14.99
 
-[Pixksel](https://www.piskelapp.com/) Free browser based editor.
+[Piskel](https://www.piskelapp.com/) Free browser based editor. Nice geometric, animated example on Piskel [here](https://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDfmPWVCww/edit)
 
 [Pixen](https://pixenapp.com/) Mac and iPad ($15 / $5)
 
