@@ -3,6 +3,14 @@
 
 [Pattern Ideas](https://github.com/tracyscott/RainbowStudio/wiki/Pattern-Ideas)
 
+### Shader Patterns
+For Shader patterns, use the ShaderToy pattern.  Shader files are editable and reloadable in the UI.  Make sure you change the application associated with .frag to something reasonable.  By default it was trying to edit with XCode on my machine.  Right-click a .frag file, Get Info, Open With..., and then select 'Change All...'  I use [SublimeText 2](https://www.sublimetext.com/) (not free though).  You can also edit them at [Shadertoy](http://shadertoy.com).
+
+Good introduction to shader programming:
+[Book of Shaders](https://thebookofshaders.com/)
+
+The current ShaderToyAudio pattern only passes in equalizer bars.  Not the full FFT and Audio buffer like examples on http://shadertoy.com.  I will be fixing that in the next couple of days.
+
 ## Animated Pixel Art Tools
 I use [aesprite](https://www.aseprite.org).  It can import sprite sheets and convert them to animated GIFs, which can be used by the AnimatedSpritePP pattern.  Supports onion skinning (shows faint previous and next frames for animation reference). Windows, Mac, Linux $14.99
 
