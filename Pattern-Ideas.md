@@ -1,3 +1,6 @@
+NOTE: Put patterns in a new *.pde file to minimize merge conflicts.  LX uses Java Reflection to auto-register patterns so as long as you are a subclass of LXPattern you will show up automatically.  Black and white patterns can be multiplied by pure color patterns.  Black and white patterns should have @LXCategory(LXCategory.FORM) annotations before the class declaration.  Colorizations should have @LXCategory(LXCategory.COLOR).  I have also been marking classes with their own colorization (such as animated gifs) as FORM classes.  Black and white might also be classified as TEXTURE.  The options are COLOR, FORM, TEXTURE, TEST, OTHER.
+
+
 Add pattern ideas here.
 
 There are a some basic patterns that can be implemented to help build bigger effects. This also includes various ideas mentioned from team members.
